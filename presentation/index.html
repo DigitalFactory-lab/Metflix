@@ -339,8 +339,9 @@ body {
 .wordmark { gap:24px; }
 .wm { display:inline-block; font-size:0; line-height:1; color:transparent; flex:0 0 auto; width:570px; height:157px; background:var(--metflix-mark) left center/contain no-repeat; }
 .season { color:#fafafa; border-color:rgba(255,255,255,.42); background:rgba(0,0,0,.36); font-size:18px; padding:9px 18px; letter-spacing:.13em; }
-.hero .atelier-benefits { margin:-8px 0 0; max-width:630px; font-size:15.75px; line-height:1.6; color:#d4d7df; text-shadow:0 2px 14px rgba(0,0,0,.8); }
-.hero .hero-start { align-self:flex-start; min-height:46px; padding:0 22px; font-size:18px; border-radius:8px; box-shadow:0 8px 24px rgba(229,9,20,.28); }
+.hero .atelier-benefits { margin:-8px 0 0; max-width:630px; font-size:12.6px; line-height:1.6; color:#d4d7df; text-shadow:0 2px 14px rgba(0,0,0,.8); }
+.hero .hero-start { align-self:flex-start; min-height:40px; padding:0 17px; font-size:16px; font-weight:700; gap:9px; border-radius:6px; background:linear-gradient(180deg,#ef0b15 0%,#d20811 100%); border:1px solid #d20811; color:#fff; box-shadow:0 5px 13px rgba(0,0,0,.3),0 3px 12px rgba(229,9,20,.25); }
+.hero .hero-start svg { width:16px; height:16px; }
 .hero .lead.big { font-size:35px; line-height:1.34; font-weight:500; max-width:630px; text-shadow:0 2px 14px rgba(0,0,0,.7); }
 .eplist { margin-top:5px; gap:15px; }
 .eplist li { background:linear-gradient(140deg,rgba(32,36,44,.93),rgba(14,16,22,.92)); border:1px solid rgba(255,255,255,.18); border-top:2px solid rgba(229,9,20,.85); border-radius:8px; min-width:236px; padding:19px 20px; font-size:21px; letter-spacing:-.025em; box-shadow:0 10px 30px rgba(0,0,0,.33); }
@@ -461,8 +462,8 @@ button:focus-visible,input:focus-visible { outline-color:#ff6a6f; }
   <p class="kicker">Digital Factory</p>
   <div class="wordmark"><h1 class="story-title">Tes histoires.<br><span>Ta série.</span></h1><span class="season">Saison 1</span></div>
   <p class="lead big">Aujourd’hui, chacun devient le héros de sa propre série.</p>
-  <button class="btn hero-start" id="startPresentation" type="button">Démarrer la présentation</button>
   <p class="atelier-benefits">Tu as des qualités que tu utilises chaque jour, parfois sans t’en rendre compte. Avec l’aide du groupe, repère-les et raconte-les dans une courte bande-annonce de toi. Tu repartiras avec des mots et des exemples concrets pour parler de tes points forts dans ta recherche d’emploi, notamment en entretien d’embauche.</p>
+  <button class="btn hero-start" id="startPresentation" type="button"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3.3 1.8v12.4L13.5 8 3.3 1.8Z"/></svg><span>Présentation</span></button>
   <ol class="eplist" aria-label="Programme de la séance">
 <li><button class="episode-card episode-1" type="button" data-goto-chapter="casting"><span class="episode-image" aria-hidden="true"></span><span class="episode-caption"><span class="epn">Épisode 1</span><span class="episode-title">Le casting</span></span></button></li>
 <li><button class="episode-card episode-2" type="button" data-goto-chapter="scenaristes"><span class="episode-image" aria-hidden="true"></span><span class="episode-caption"><span class="epn">Épisode 2</span><span class="episode-title">La salle des scénaristes</span></span></button></li>
