@@ -1057,7 +1057,9 @@ button:focus-visible,input:focus-visible { outline-color:#ff6a6f; }
   var screens = Array.prototype.slice.call(document.querySelectorAll('.screen'));
   var chapterBtns = Array.prototype.slice.call(document.querySelectorAll('[data-goto-chapter]'));
   var prevBtn = $('prev'), nextBtn = $('next');
-  var current = parseInt(load('ecran', 0), 10);
+  var fromIntro = location.hash === '#ouverture';
+  var current = fromIntro ? 0 : parseInt(load('ecran', 0), 10);
+  if (fromIntro) history.replaceState(history.state, '', location.pathname + location.search);
   if (!(current >= 0 && current < screens.length)) current = 0;
   function show(i) {
     current = Math.max(0, Math.min(screens.length - 1, i));

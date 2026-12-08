@@ -16,11 +16,11 @@
   </style>
 </head>
 <body>
-  <a id="entrer" href="presentation/">
+  <a id="entrer" href="presentation/#ouverture">
     <img src="assets/metflix-enseigne-neon-d774e30.webp" alt="Ouvrir la présentation METFLIX">
   </a>
   <script>
-    document.getElementById('entrer').href += location.search + location.hash;
+    document.getElementById('entrer').href = 'presentation/' + location.search + '#ouverture';
   </script>
 </body>
 </html>
