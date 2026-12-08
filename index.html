@@ -1,2 +1,25 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0d1017"><title>METFLIX · La présentation</title><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><script>location.replace('presentation/'+location.search+location.hash);</script><meta http-equiv="refresh" content="0;url=presentation/"><link rel="shortcut icon" href="favicon.ico"></head><body style="margin:0;background:#0d1017;color:#fff;font-family:sans-serif"><noscript><a style="color:#fff" href="presentation/">Ouvrir la présentation METFLIX</a></noscript></body></html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070e13">
+  <title>METFLIX · ON AIR</title>
+  <link rel="icon" href="favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <style>
+    html, body { height: 100%; margin: 0; background: #070e13; }
+    a, img { display: block; width: 100%; height: 100%; }
+    img { object-fit: contain; }
+    a:focus-visible { outline: 3px solid white; outline-offset: -4px; }
+  </style>
+</head>
+<body>
+  <a id="entrer" href="presentation/">
+    <img src="assets/intro-on-air.webp" alt="ON AIR – Ouvrir la présentation METFLIX">
+  </a>
+  <script>
+    document.getElementById('entrer').href += location.search + location.hash;
+  </script>
+</body>
+</html>
