@@ -10,13 +10,23 @@
   <style>
     html, body { height: 100%; margin: 0; background: #070e13; }
     a, img { display: block; width: 100%; height: 100%; }
+    #entrer { position: relative; }
     img { object-fit: contain; }
+    .df-logo {
+      position: absolute;
+      right: max(2.5vw, env(safe-area-inset-right));
+      bottom: max(3vh, env(safe-area-inset-bottom));
+      width: clamp(68px, 7vw, 105px);
+      height: auto;
+      filter: drop-shadow(0 1px 3px #000);
+    }
     a:focus-visible { outline: 3px solid white; outline-offset: -4px; }
   </style>
 </head>
 <body>
   <a id="entrer" href="presentation/">
     <img src="assets/intro-on-air.webp" alt="ON AIR – Ouvrir la présentation METFLIX">
+    <img class="df-logo" src="../Cyber/assets/logo-digital-factory-blanc.png" alt="Digital Factory">
   </a>
   <script>
     document.getElementById('entrer').href += location.search + location.hash;
